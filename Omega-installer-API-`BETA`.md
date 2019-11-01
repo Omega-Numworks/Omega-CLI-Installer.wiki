@@ -10,4 +10,4 @@ installer.logo()
 
 Now, use your IDE. Functions are all documented.
 
-Note: Omega-CLI is in beta, so the API may change.
+**Note:** Omega-CLI is in beta, so the API may change.
