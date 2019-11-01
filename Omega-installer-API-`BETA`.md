@@ -7,3 +7,7 @@ To check if it works perfectly,
 ```python
 installer.logo()
 ```
+
+Now, use your IDE. Functions are all documented.
+
+Note: Omega-CLI is in beta, so the API may change.
